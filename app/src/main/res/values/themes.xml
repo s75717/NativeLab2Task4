@@ -1,0 +1,11 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="Base.Theme.S75717_Lab2_Task3" parent="Theme.Material3.DayNight.NoActionBar">
+        <!-- Customize your light theme here. -->
+        <!-- <item name="colorPrimary">@color/my_light_primary</item> -->
+    </style>
+
+    <style name="Theme.S75717_Lab2_Task3" parent="Base.Theme.S75717_Lab2_Task3" />
+
+    <style name="Theme.LabWidget" parent="Theme.Material3.Light.NoActionBar"/>
+</resources>
